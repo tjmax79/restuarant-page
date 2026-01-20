@@ -1,0 +1,9 @@
+body{
+    font-family:'Google Sans Code', monospace;
+}
+
+header{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+}
